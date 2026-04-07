@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./(style)/style.css">
+    <link rel="stylesheet" href="./(style)/transactions.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono" rel="stylesheet">
+</head>
+
+<body>
+    <div class="side-nav">
+        <h2 class="username">Eitan Ontiveros Gabriel</h2>
+        <a href="/index.html" class="nav-page-btn">Dashboard</a>
+        <a href="./transactions.html" class="nav-page-btn">Transactions</a>
+        <a href="./cards.html" class="nav-page-btn">Cards</a>
+        <a href="./settings.html" class="nav-page-btn">Settings</a>
+    </div>
+    <div class="main main-transactions">
+        <div class="stats" id="stats"></div>
+        <div class="filter-buttons" id="filterButtons"></div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Concept</th>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                    <th>Payment Method</th>
+                    <th>Card Bank</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

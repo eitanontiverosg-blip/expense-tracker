@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./(style)/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono" rel="stylesheet">
+</head>
+
+<body>
+    <div class="side-nav">
+        <h2 class="username">Eitan Ontiveros Gabriel</h2>
+        <a href="/index.html" class="nav-page-btn">Dashboard</a>
+        <a href="./transactions.html" class="nav-page-btn">Transactions</a>
+        <a href="./cards.html" class="nav-page-btn">Cards</a>
+        <a href="./settings.html" class="nav-page-btn">Settings</a>
+    </div>
+
+    <div class="main">
+        <h1>Personal Expense Tracker</h1>
+        <div class="dashboard">
+            <div id="first-sect">
+                <div class="numbers-db">
+                    <div class="current-balance-db">
+                        <h3>Current Balance</h3>
+                        <h2>$0.00</h2>
+                        <p>21%</p>
+                    </div>
+                    <div class="total-income-db">
+                        <h3>Total Income</h3>
+                        <h2>$0.00</h2>
+                        <p>7.9%</p>
+                    </div>
+                    <div class="total-expenses-db">
+                        <h3>Total Expenses</h3>
+                        <h2>$0.00</h2>
+                        <p>32%</p>
+                    </div>
+                </div>
+                <div class="create-transaction-db">
+                    <a href="./transactions.html" class="view-transactions-db">Transactions</a>
+                    <a class="create-income-db">New Income</a>
+                    <a class="create-expense-db">New Expense</a>
+                </div>
+                <div class="latest-transactions-db">
+                    <p>Latest Transactions</p>
+                </div>
+            </div>
+            <div id="second-sect">
+                <div class="last-transactions-db">
+                    <p>Latest Transactions</p>
+                    <div class="table-container">
+                        <label for="month-select">Select a Month</label>
+                        <select id="month-select" name="month">
+                            <option value="jan">January</option>
+                            <option value="feb">February</option>
+                            <option value="mar">March</option>
+                            <option value="apr">April</option>
+                            <option value="may">May</option>
+                            <option value="jun">June</option>
+                            <option value="jul">July</option>
+                            <option value="aug">August</option>
+                            <option value="sep">September</option>
+                            <option value="oct">October</option>
+                            <option value="nov">November</option>
+                            <option value="dec">December</option>
+                        </select>
+                        <table>
+                            <tr>
+                                <th>CONCEPT</th>
+                                <th>DATE</th>
+                                <th>AMOUNT</th>
+                                <th>METHOD</th>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                            <tr>
+                                <td>Starbucks</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Card</td>
+                            </tr>
+                            <tr>
+                                <td>Hair Cut</td>
+                                <td>Jan 01</td>
+                                <td>$100.00</td>
+                                <td>Cash</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

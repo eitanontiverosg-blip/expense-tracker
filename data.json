@@ -1,0 +1,502 @@
+[
+  {
+    "category": "Food & Dining",
+    "concept": "Grocery Shopping",
+    "type": "expense",
+    "amount": 87.45,
+    "date": "2024-03-01",
+    "hour": "09:45",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Beverages",
+    "concept": "Coffee Break",
+    "type": "expense",
+    "amount": 4.75,
+    "date": "2024-03-01",
+    "hour": "11:30",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Salary",
+    "concept": "Monthly Salary",
+    "type": "income",
+    "amount": 2500.00,
+    "date": "2024-03-01",
+    "hour": "00:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Food & Dining",
+    "concept": "Lunch Meeting",
+    "type": "expense",
+    "amount": 32.50,
+    "date": "2024-03-02",
+    "hour": "13:15",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Gas Station",
+    "type": "expense",
+    "amount": 55.20,
+    "date": "2024-03-02",
+    "hour": "17:20",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Health",
+    "concept": "Pharmacy Purchase",
+    "type": "expense",
+    "amount": 43.10,
+    "date": "2024-03-03",
+    "hour": "10:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Entertainment",
+    "concept": "Movie Tickets",
+    "type": "expense",
+    "amount": 28.00,
+    "date": "2024-03-03",
+    "hour": "19:45",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Freelance",
+    "concept": "Web Project",
+    "type": "income",
+    "amount": 450.00,
+    "date": "2024-03-03",
+    "hour": "14:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Home Improvement",
+    "concept": "Hardware Store",
+    "type": "expense",
+    "amount": 67.30,
+    "date": "2024-03-04",
+    "hour": "14:30",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Parking Fee",
+    "type": "expense",
+    "amount": 12.00,
+    "date": "2024-03-04",
+    "hour": "08:15",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Education",
+    "concept": "Online Course",
+    "type": "expense",
+    "amount": 120.00,
+    "date": "2024-03-05",
+    "hour": "21:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Fitness",
+    "concept": "Fitness Class",
+    "type": "expense",
+    "amount": 15.00,
+    "date": "2024-03-05",
+    "hour": "18:30",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Utilities",
+    "concept": "Electric Bill",
+    "type": "expense",
+    "amount": 89.00,
+    "date": "2024-03-06",
+    "hour": "10:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Utilities",
+    "concept": "Water Bill",
+    "type": "expense",
+    "amount": 45.30,
+    "date": "2024-03-06",
+    "hour": "10:15",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Utilities",
+    "concept": "Internet Bill",
+    "type": "expense",
+    "amount": 70.00,
+    "date": "2024-03-07",
+    "hour": "11:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Shopping",
+    "concept": "Clothing Store",
+    "type": "expense",
+    "amount": 120.50,
+    "date": "2024-03-07",
+    "hour": "15:30",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Dining",
+    "concept": "Restaurant Dinner",
+    "type": "expense",
+    "amount": 65.00,
+    "date": "2024-03-08",
+    "hour": "20:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Bus Ticket",
+    "type": "expense",
+    "amount": 2.50,
+    "date": "2024-03-08",
+    "hour": "07:30",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Gift",
+    "concept": "Birthday Gift",
+    "type": "expense",
+    "amount": 35.00,
+    "date": "2024-03-09",
+    "hour": "12:00",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Investment",
+    "concept": "Dividend Payment",
+    "type": "income",
+    "amount": 120.00,
+    "date": "2024-03-09",
+    "hour": "09:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Health",
+    "concept": "Doctor Visit",
+    "type": "expense",
+    "amount": 85.00,
+    "date": "2024-03-10",
+    "hour": "11:30",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Pharmacy",
+    "concept": "Prescription Meds",
+    "type": "expense",
+    "amount": 28.75,
+    "date": "2024-03-10",
+    "hour": "13:45",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Entertainment",
+    "concept": "Concert Tickets",
+    "type": "expense",
+    "amount": 95.00,
+    "date": "2024-03-11",
+    "hour": "18:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Car Insurance",
+    "type": "expense",
+    "amount": 210.00,
+    "date": "2024-03-11",
+    "hour": "09:30",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Bonus",
+    "concept": "Performance Bonus",
+    "type": "income",
+    "amount": 750.00,
+    "date": "2024-03-12",
+    "hour": "00:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Food & Dining",
+    "concept": "Pizza Delivery",
+    "type": "expense",
+    "amount": 22.99,
+    "date": "2024-03-12",
+    "hour": "20:30",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Shopping",
+    "concept": "Electronics Store",
+    "type": "expense",
+    "amount": 189.99,
+    "date": "2024-03-13",
+    "hour": "16:20",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Subscription",
+    "concept": "Netflix Monthly",
+    "type": "expense",
+    "amount": 15.99,
+    "date": "2024-03-13",
+    "hour": "08:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Subscription",
+    "concept": "Spotify Premium",
+    "type": "expense",
+    "amount": 9.99,
+    "date": "2024-03-14",
+    "hour": "08:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Taxi Ride",
+    "type": "expense",
+    "amount": 18.50,
+    "date": "2024-03-14",
+    "hour": "22:15",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Refund",
+    "concept": "Store Refund",
+    "type": "income",
+    "amount": 45.00,
+    "date": "2024-03-15",
+    "hour": "13:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Home",
+    "concept": "Cleaning Supplies",
+    "type": "expense",
+    "amount": 24.30,
+    "date": "2024-03-15",
+    "hour": "11:45",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Pet Care",
+    "concept": "Pet Food",
+    "type": "expense",
+    "amount": 42.00,
+    "date": "2024-03-16",
+    "hour": "10:30",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Pet Care",
+    "concept": "Vet Visit",
+    "type": "expense",
+    "amount": 110.00,
+    "date": "2024-03-16",
+    "hour": "14:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Dining",
+    "concept": "Brunch Cafe",
+    "type": "expense",
+    "amount": 38.75,
+    "date": "2024-03-17",
+    "hour": "11:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Entertainment",
+    "concept": "Bowling Night",
+    "type": "expense",
+    "amount": 45.00,
+    "date": "2024-03-17",
+    "hour": "20:00",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Rental",
+    "concept": "Apartment Rent",
+    "type": "expense",
+    "amount": 1200.00,
+    "date": "2024-03-18",
+    "hour": "09:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Grocery",
+    "concept": "Farmers Market",
+    "type": "expense",
+    "amount": 34.20,
+    "date": "2024-03-18",
+    "hour": "08:30",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Gift",
+    "concept": "Wedding Gift",
+    "type": "expense",
+    "amount": 100.00,
+    "date": "2024-03-19",
+    "hour": "15:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Freelance",
+    "concept": "Consulting Fee",
+    "type": "income",
+    "amount": 600.00,
+    "date": "2024-03-19",
+    "hour": "17:30",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Transportation",
+    "concept": "Metro Pass",
+    "type": "expense",
+    "amount": 40.00,
+    "date": "2024-03-20",
+    "hour": "07:45",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Health",
+    "concept": "Gym Membership",
+    "type": "expense",
+    "amount": 55.00,
+    "date": "2024-03-20",
+    "hour": "09:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Shopping",
+    "concept": "Book Purchase",
+    "type": "expense",
+    "amount": 18.99,
+    "date": "2024-03-21",
+    "hour": "14:30",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Dining",
+    "concept": "Sushi Dinner",
+    "type": "expense",
+    "amount": 72.50,
+    "date": "2024-03-21",
+    "hour": "19:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Bonus",
+    "concept": "Referral Bonus",
+    "type": "income",
+    "amount": 200.00,
+    "date": "2024-03-22",
+    "hour": "10:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Home",
+    "concept": "Furniture Store",
+    "type": "expense",
+    "amount": 350.00,
+    "date": "2024-03-22",
+    "hour": "12:30",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  },
+  {
+    "category": "Entertainment",
+    "concept": "Museum Visit",
+    "type": "expense",
+    "amount": 15.00,
+    "date": "2024-03-23",
+    "hour": "15:45",
+    "paymentMethod": "Cash",
+    "cardBank": "Cash"
+  },
+  {
+    "category": "Utilities",
+    "concept": "Phone Bill",
+    "type": "expense",
+    "amount": 65.00,
+    "date": "2024-03-23",
+    "hour": "09:00",
+    "paymentMethod": "Card",
+    "cardBank": "American Express"
+  },
+  {
+    "category": "Salary",
+    "concept": "Overtime Pay",
+    "type": "income",
+    "amount": 325.00,
+    "date": "2024-03-24",
+    "hour": "00:00",
+    "paymentMethod": "Card",
+    "cardBank": "Banorte"
+  },
+  {
+    "category": "Grocery",
+    "concept": "Supermarket Visit",
+    "type": "expense",
+    "amount": 94.30,
+    "date": "2024-03-24",
+    "hour": "11:00",
+    "paymentMethod": "Card",
+    "cardBank": "BBVA"
+  }
+]

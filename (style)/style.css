@@ -1,0 +1,148 @@
+body {
+    font-family: "Roboto Mono", sans-serif;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+ /* Side Nav Bar Style and Main */
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 350px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: cornflowerblue;
+    padding: 20px;
+}
+.username {
+    padding-bottom: 30px;
+}
+.nav-page-btn {
+    text-decoration: none;
+    font-size: 20px;
+    margin: 8px;
+    padding: 10px 5px;
+    border: 2px solid rgb(82, 82, 82);
+    border-radius: 8px;
+    color: black;
+}
+.nav-page-btn:hover {
+    box-shadow: 3px 3px 5px hsla(0, 0%, 0%, 0.3);
+}
+.main{
+    height: 100%;
+    top: 0;
+    margin-left: 390px;
+    width: 100%;
+}
+
+/* Dashboard Style */
+.dashboard {
+    display: flex;
+    margin: 30px;
+}
+#first-sect {
+    width: 65%;
+}
+#second-sect {
+    width: 35%;
+}
+.numbers-db {
+    display: flex;
+    justify-content: space-between;
+}
+.numbers-db div {
+    border-radius: 8px;
+    max-width: 230px;
+    width: 100%;
+    padding: 10px;
+}
+.numbers-db h3 {
+    margin: 5px 0;
+    font-size: 20px;
+}
+.numbers-db p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+.numbers-db h2 {
+    margin: 10px 0;
+    font-size: 35px;
+    color: rgb(57, 57, 57);
+}
+.current-balance-db {
+    background-color: rgb(197, 255, 255);
+}
+.total-income-db {
+    background-color: rgb(222, 189, 222);
+}
+.total-expenses-db {
+    background-color: rgb(199, 255, 199);
+}
+
+.create-transaction-db{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.create-transaction-db a{
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-family: inherit;
+    max-width: 230px;
+    width: 100%;
+    padding: 10px;
+}
+
+.create-expense-db {
+    background-color: rgb(255, 199, 199);
+    border-radius: 8px;
+}
+
+.create-income-db {
+    background-color: rgb(199, 255, 199);
+    border-radius: 8px;
+}
+
+.view-transactions-db {
+    background-color: rgb(197, 255, 255);
+    border-radius: 8px;
+}
+
+/* Transactions Style */
+.last-transactions-db {
+    margin-left: 20px;
+}
+.last-transactions-db p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.table-container {
+    border: 2px solid rgb(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.last-transactions-db table {
+    width: 100%;
+    padding-top: 10px;
+}
+
+.last-transactions-db th {
+    text-align: left;
+    border-bottom: 2px dashed rgb(0, 0, 0, 0.3);
+    padding: 5px;
+}
+
+.last-transactions-db td {
+    padding: 5px;
+    border-bottom: 2px dashed rgb(0, 0, 0, 0.1);
+}

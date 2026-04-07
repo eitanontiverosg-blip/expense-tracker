@@ -1,0 +1,30 @@
+.main-transactions {
+    height: 100%;
+    top: 0;
+    margin-left: 390px;
+    padding: 20px;
+    width: 100%;
+}
+
+table {
+    width: calc(100% - 40px);
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid rgb(0, 0, 0, 0.3);
+    padding: 8px;
+    text-align: left;
+}
+
+.expense {
+    color: rgb(255, 0, 0);
+}
+.income {
+    color: rgb(0, 128, 0);
+}
+
+.hour {
+    color: rgb(0, 0, 0, 0.5);
+    margin: 0;
+}
